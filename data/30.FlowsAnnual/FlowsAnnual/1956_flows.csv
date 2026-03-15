@@ -1,0 +1,11 @@
+origin,destination,weight,returners,origNat,destNat
+US,GB,1,1,0,1
+US,JP,1,0,1,0
+US,IN,1,0,1,0
+US,IL,1,0,1,0
+GB,US,2,0,2,0
+GB,IE,1,0,1,0
+GB,JP,1,1,1,0
+CH,DE,1,0,1,0
+DK,US,1,0,1,0
+NL,US,1,1,0,0
